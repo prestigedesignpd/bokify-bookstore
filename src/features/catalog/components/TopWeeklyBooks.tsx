@@ -72,13 +72,13 @@ export function TopWeeklyBooks({ books, isLoading }: TopWeeklyBooksProps) {
                   delay: index * 0.1,
                   ease: EDITORIAL_EASE,
                 }}
-                className="group flex flex-col items-center gap-5 text-center sm:flex-row sm:items-center sm:gap-7 sm:text-left"
+                className="group flex h-full flex-col items-center gap-5 text-center sm:flex-row sm:items-center sm:gap-7 sm:text-left"
               >
                 <motion.div
                   whileHover={{ y: -5, rotate: -2 }}
                   whileTap={{ scale: 0.98 }}
                   transition={tactileSpring}
-                  className="aspect-[2/3] w-44 shrink-0 sm:w-48 md:w-52"
+                  className="h-[264px] w-44 shrink-0 sm:h-[288px] sm:w-48 md:h-[312px] md:w-52"
                 >
                   <Link
                     to={getBookDetailPath(book.slug)}
@@ -100,7 +100,7 @@ export function TopWeeklyBooks({ books, isLoading }: TopWeeklyBooksProps) {
                     to={getBookDetailPath(book.slug)}
                     onClick={() => window.scrollTo({ top: 0 })}
                   >
-                    <h3 className="font-heading text-xl font-semibold tracking-tight text-foreground transition-colors group-hover:text-primary sm:text-[1.375rem]">
+                    <h3 className="h-14 font-heading text-xl font-semibold tracking-tight text-foreground transition-colors group-hover:text-primary sm:text-[1.375rem]">
                       {book.title}
                     </h3>
                   </Link>
@@ -109,7 +109,7 @@ export function TopWeeklyBooks({ books, isLoading }: TopWeeklyBooksProps) {
                     {formatUsdPrice(book.price_cents)}
                   </p>
 
-                  <p className="mt-3 line-clamp-3 max-w-md text-sm leading-relaxed text-muted-foreground">
+                  <p className="mt-3 line-clamp-3 h-16 max-w-md text-sm leading-relaxed text-muted-foreground">
                     {book.description}
                   </p>
 

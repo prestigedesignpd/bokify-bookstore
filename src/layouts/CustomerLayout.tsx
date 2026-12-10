@@ -17,10 +17,12 @@ import { useAuthStore } from '@/features/auth/store/useAuthStore'
 import { CartDrawer } from '@/features/cart/components/CartDrawer'
 import { useCustomerDashboard } from '@/features/customer/hooks/useCustomerDashboard'
 import { EDITORIAL_EASE, tactileSpring } from '@/lib/motion'
+import { useRouteDocumentTitle } from '@/lib/useDocumentTitle'
 import { SiteFooter } from './components/SiteFooter'
 import { SiteHeader } from './components/SiteHeader'
 
 export function CustomerLayout() {
+  useRouteDocumentTitle()
   const user = useAuthStore((state) => state.user)
   const location = useLocation()
   const { mutate: signOut } = useSignOut()

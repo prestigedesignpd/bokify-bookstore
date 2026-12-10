@@ -119,6 +119,22 @@ npm run dev
 
 ---
 
+## Deploy to Vercel
+
+The project includes `vercel.json` for Vite production builds and client-side route fallbacks.
+
+1. Import the GitHub repository in Vercel.
+2. Add these environment variables in **Project Settings → Environment Variables**:
+   - `VITE_SUPABASE_URL`
+   - `VITE_SUPABASE_ANON_KEY`
+   - `VITE_ADMIN_PASSWORD`
+3. Apply the variables to Production, Preview, and Development as needed.
+4. Deploy the project. Vercel will run `npm run build` and publish `dist`.
+
+Routes such as `/shop`, `/authors`, `/account/orders`, and `/admin/overview` are rewritten to `index.html` so direct links and refreshes work.
+
+---
+
 ## Project Conventions
 
 See [AGENTS.md](./AGENTS.md) for architecture, data/security rules, naming conventions, and validation guidelines.

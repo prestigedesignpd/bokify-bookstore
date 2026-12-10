@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { useRouteDocumentTitle } from '@/lib/useDocumentTitle'
 import { ScrollToTopButton } from '@/components/shared/ScrollToTopButton'
 import { CartDrawer } from '@/features/cart/components/CartDrawer'
 import { SiteFooter } from './components/SiteFooter'
@@ -9,6 +10,7 @@ type AuthLayoutProps = {
 }
 
 export function AuthLayout({ children }: AuthLayoutProps) {
+  useRouteDocumentTitle()
   return (
     <div id="top" className="flex min-h-screen flex-col bg-background text-foreground">
       <SiteHeader />

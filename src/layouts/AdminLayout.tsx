@@ -15,6 +15,7 @@ import { BrandLogo } from '@/components/shared/BrandLogo'
 import { useAdminWorkspace } from '@/features/admin/hooks/useAdminWorkspace'
 import { useAdminAuthStore } from '@/features/admin/store/useAdminAuthStore'
 import { EDITORIAL_EASE } from '@/lib/motion'
+import { useRouteDocumentTitle } from '@/lib/useDocumentTitle'
 
 type AdminNavItem = {
   name: string
@@ -51,6 +52,7 @@ const SIDEBAR_LINKS: AdminNavItem[] = [
 ]
 
 export function AdminLayout() {
+  useRouteDocumentTitle()
   const location = useLocation()
   const navigate = useNavigate()
   const isAdminAuthenticated = useAdminAuthStore((state) =>

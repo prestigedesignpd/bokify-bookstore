@@ -99,9 +99,9 @@ export function HomeBookShowcaseSection({
                   delay: (index % 4) * 0.06,
                   ease: EDITORIAL_EASE,
                 }}
-                className="group flex w-[196px] shrink-0 snap-start flex-col items-center text-center sm:w-[220px] lg:w-auto"
+                className="group flex h-full w-[196px] shrink-0 snap-start flex-col items-center text-center sm:w-[220px] lg:w-auto"
               >
-                <div className="relative aspect-[2/3] w-full">
+                <div className="relative aspect-[2/3] w-full shrink-0 overflow-hidden rounded-sm bg-card">
                   <Link
                     to={getBookDetailPath(book.slug)}
                     onClick={() => window.scrollTo({ top: 0 })}
@@ -134,19 +134,19 @@ export function HomeBookShowcaseSection({
                   </motion.button>
                 </div>
 
-                <p className="mt-4 text-xs font-medium text-muted-foreground">
+                <p className="mt-4 h-4 text-xs font-medium text-muted-foreground">
                   {book.author.name}
                 </p>
 
                 <Link
                   to={getBookDetailPath(book.slug)}
                   onClick={() => window.scrollTo({ top: 0 })}
-                  className="mt-1 line-clamp-1 font-heading text-base font-semibold text-foreground transition-colors hover:text-primary"
+                  className="mt-1 line-clamp-1 h-6 font-heading text-base font-semibold text-foreground transition-colors hover:text-primary"
                 >
                   {book.title}
                 </Link>
 
-                <div className="mt-1 flex flex-wrap items-center justify-center gap-1.5 text-sm">
+                <div className="mt-1 h-5 flex flex-wrap items-center justify-center gap-1.5 text-sm">
                   <span className="font-semibold tabular-nums text-foreground">
                     {formatUsdPrice(book.price_cents)}
                   </span>

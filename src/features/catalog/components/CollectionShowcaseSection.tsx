@@ -111,7 +111,7 @@ export function CollectionShowcaseSection({
                 }}
                 className="group flex flex-col text-center"
               >
-                <div className="relative flex aspect-[2/3] w-full items-center justify-center overflow-hidden rounded-md transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-1.5">
+                <div className="relative flex aspect-[2/3] w-full shrink-0 items-center justify-center overflow-hidden rounded-md bg-card transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-1.5">
                   <Link
                     to={getBookDetailPath(book.slug)}
                     onClick={() => window.scrollTo({ top: 0 })}

@@ -128,7 +128,7 @@ values
     (select id from public.authors where slug = 'j-r-r-tolkien'),
     (select id from public.categories where slug = 'fantasy'),
     '/images/books/the-hobbit.jpg',
-    2500, 3000, 5,
+    2500, 3000, 4.6,
     true, false, true, 'Classic', 1937, 6
   ),
   (
@@ -183,7 +183,7 @@ values
     (select id from public.authors where slug = 'frank-herbert'),
     (select id from public.categories where slug = 'science-fiction'),
     '/images/books/dune.jpg',
-    2900, 3500, 5,
+    2900, 3500, 4.5,
     true, true, true, 'Essential', 1965, 11
   ),
   (
@@ -238,7 +238,7 @@ values
     (select id from public.authors where slug = 'jane-austen'),
     (select id from public.categories where slug = 'romance'),
     '/images/books/pride-and-prejudice.jpg',
-    1900, 2400, 5,
+    1900, 2400, 4.7,
     true, false, true, 'Classic', 1813, 16
   ),
   (
@@ -337,7 +337,7 @@ values
     (select id from public.authors where slug = 'viktor-frankl'),
     (select id from public.categories where slug = 'nonfiction'),
     '/images/books/mans-search-for-meaning.jpg',
-    1900, 2400, 5,
+    1900, 2400, 4.6,
     false, false, true, null, 1946, 25
   ),
   (
@@ -381,7 +381,7 @@ values
     (select id from public.authors where slug = 'agatha-christie'),
     (select id from public.categories where slug = 'mystery-thriller'),
     '/images/books/and-then-there-were-none.jpg',
-    2000, 2500, 5,
+    2000, 2500, 4.4,
     false, false, true, null, 1939, 29
   ),
   (

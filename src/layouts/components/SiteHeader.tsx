@@ -61,8 +61,6 @@ export function SiteHeader() {
 
   const isHome = location.pathname === routePaths.home
   const isShop = location.pathname === routePaths.shop
-  const isBestsellers = location.pathname === routePaths.bestsellers
-  const isNewArrivals = location.pathname === routePaths.newArrivals
   const isAuthors =
     location.pathname === routePaths.authors ||
     location.pathname.startsWith('/authors/')
@@ -335,16 +333,6 @@ export function SiteHeader() {
                     active: isShop,
                   },
                   {
-                    label: 'Bestsellers',
-                    onClick: () => navigateAndScrollTop(routePaths.bestsellers),
-                    active: isBestsellers,
-                  },
-                  {
-                    label: 'New Arrivals',
-                    onClick: () => navigateAndScrollTop(routePaths.newArrivals),
-                    active: isNewArrivals,
-                  },
-                  {
                     label: 'Authors',
                     onClick: () => navigateAndScrollTop(routePaths.authors),
                     active: isAuthors,
@@ -552,28 +540,6 @@ export function SiteHeader() {
             )}
           >
             Shop
-          </button>
-
-          <button
-            type="button"
-            onClick={() => navigateAndScrollTop(routePaths.bestsellers)}
-            className={cn(
-              desktopLinkClass,
-              isBestsellers && 'text-primary after:scale-x-100',
-            )}
-          >
-            Bestsellers
-          </button>
-
-          <button
-            type="button"
-            onClick={() => navigateAndScrollTop(routePaths.newArrivals)}
-            className={cn(
-              desktopLinkClass,
-              isNewArrivals && 'text-primary after:scale-x-100',
-            )}
-          >
-            New Arrivals
           </button>
 
           <button

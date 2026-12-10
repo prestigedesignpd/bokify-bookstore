@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { motion } from 'framer-motion'
 import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
+import nineElevenLogo from '@/assets/developer/9eleventech.png'
 import { getBookDetailPath, routePaths } from '@/app/router/paths'
 import { BrandLogo } from '@/components/shared/BrandLogo'
 import { StarRating } from '@/components/shared/StarRating'
@@ -79,7 +80,7 @@ export function SiteFooter() {
     (state) => state.setDiscountedOnly,
   )
 
-  const bestsellers = data?.bestsellers ?? []
+  const bestsellers = (data?.bestsellers ?? []).slice(0, 2)
 
   const goToHomeSection = (hash: string) => {
     if (location.pathname !== routePaths.home) {
@@ -208,13 +209,13 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
-                <button
-                  type="button"
-                  onClick={() => goToHomeSection('#categories')}
-                  className="cursor-pointer transition-colors hover:text-emerald-400"
+                <Link
+                  to={routePaths.bestsellers}
+                  onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+                  className="transition-colors hover:text-emerald-400"
                 >
-                  Categories
-                </button>
+                  Bestsellers
+                </Link>
               </li>
               <li>
                 <Link
@@ -348,10 +349,25 @@ export function SiteFooter() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="mx-auto max-w-7xl px-4 py-5 text-center text-xs text-white/60 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 py-5 text-xs text-white/60 sm:flex-row sm:px-6 lg:px-8">
           <p>Copyright &copy; {CURRENT_YEAR} Bokify. All rights reserved.</p>
         </div>
       </div>
+
+      <a
+        href="https://9eleventech.online"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Visit 9ElevenTech"
+        className="fixed bottom-3 left-3 z-50 flex items-center gap-2 rounded-full border border-white/15 bg-brand-ink/95 px-3 py-2 shadow-[0_8px_30px_rgba(0,0,0,0.28)] backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-emerald-400/50 hover:bg-brand-ink sm:bottom-5 sm:left-5"
+      >
+        <span className="text-[10px] font-medium text-white/60">Developed by</span>
+        <img
+          src={nineElevenLogo}
+          alt="9ElevenTech — Engineering the Future"
+          className="h-5 w-auto object-contain"
+        />
+      </a>
     </footer>
   )
 }

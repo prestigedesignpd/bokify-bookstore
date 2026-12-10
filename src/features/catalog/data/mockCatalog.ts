@@ -7,19 +7,19 @@ import cover6 from '@/assets/books-images/the-hobbit.jpg'
 import cover7 from '@/assets/books-images/a-game-of-thrones.jpg'
 import cover8 from '@/assets/books-images/the-way-of-kings.jpg'
 import cover9 from '@/assets/books-images/the-name-of-the-wind.jpg'
-import cover10 from '@/assets/books-images/circe.jpg'
-import cover11 from '@/assets/books-images/dune.jpg'
+import cover10 from '@/assets/books-images/Circe.jpg'
+import cover11 from '@/assets/books-images/Dune.jpg'
 import cover12 from '@/assets/books-images/1984.jpg'
 import cover13 from '@/assets/books-images/foundation.jpg'
 import cover14 from '@/assets/books-images/the-martian.jpg'
-import cover15 from '@/assets/books-images/binti.jpg'
+import cover15 from '@/assets/books-images/Binti.jpg'
 import cover16 from '@/assets/books-images/pride-and-prejudice.jpg'
-import cover17 from '@/assets/books-images/outlander.jpg'
+import cover17 from '@/assets/books-images/Outlander.jpg'
 import cover18 from '@/assets/books-images/red-white-and-royal-blue.jpg'
 import cover19 from '@/assets/books-images/the-kiss-quotient.jpg'
 import cover20 from '@/assets/books-images/book-lovers.jpg'
 import cover21 from '@/assets/books-images/educated.jpg'
-import cover22 from '@/assets/books-images/sapiens.jpg'
+import cover22 from '@/assets/books-images/Sapiens.jpg'
 import cover23 from '@/assets/books-images/the-immortal-life-of-henrietta-lacks.jpg'
 import cover24 from '@/assets/books-images/in-cold-blood.jpg'
 import cover25 from '@/assets/books-images/mans-search-for-meaning.jpg'
@@ -517,7 +517,7 @@ export const MOCK_BOOKS: BookWithRelations[] = [
     cover_image_url: cover6,
     price_cents: 2500,
     compare_at_price_cents: 3000,
-    rating: 5,
+    rating: 4.6,
     is_featured: true,
     is_top_weekly: false,
     is_bestseller: true,
@@ -622,7 +622,7 @@ export const MOCK_BOOKS: BookWithRelations[] = [
     cover_image_url: cover11,
     price_cents: 2900,
     compare_at_price_cents: 3500,
-    rating: 5,
+    rating: 4.5,
     is_featured: true,
     is_top_weekly: true,
     is_bestseller: true,
@@ -727,7 +727,7 @@ export const MOCK_BOOKS: BookWithRelations[] = [
     cover_image_url: cover16,
     price_cents: 1900,
     compare_at_price_cents: 2400,
-    rating: 5,
+    rating: 4.7,
     is_featured: true,
     is_top_weekly: false,
     is_bestseller: true,
@@ -916,7 +916,7 @@ export const MOCK_BOOKS: BookWithRelations[] = [
     cover_image_url: cover25,
     price_cents: 1900,
     compare_at_price_cents: 2400,
-    rating: 5,
+    rating: 4.6,
     is_featured: false,
     is_top_weekly: false,
     is_bestseller: true,
@@ -1000,7 +1000,7 @@ export const MOCK_BOOKS: BookWithRelations[] = [
     cover_image_url: cover29,
     price_cents: 2000,
     compare_at_price_cents: 2500,
-    rating: 5,
+    rating: 4.4,
     is_featured: false,
     is_top_weekly: false,
     is_bestseller: true,

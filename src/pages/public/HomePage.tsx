@@ -1,11 +1,11 @@
 import { AlertCircle, RefreshCw } from 'lucide-react'
 import { routePaths } from '@/app/router/paths'
 import { Button } from '@/components/ui/button'
-import { FeaturedBooksGrid } from '@/features/catalog/components/FeaturedBooksGrid'
 import { HeroSection } from '@/features/catalog/components/HeroSection'
 import { HomeBookShowcaseSection } from '@/features/catalog/components/HomeBookShowcaseSection'
 import { PromoBanners } from '@/features/catalog/components/PromoBanners'
 import { TopAuthorsSection } from '@/features/catalog/components/TopAuthorsSection'
+import { TopWeeklyBooks } from '@/features/catalog/components/TopWeeklyBooks'
 import { ValuePropsStrip } from '@/features/catalog/components/ValuePropsStrip'
 import { useHomeCatalog } from '@/features/catalog/hooks/useHomeCatalog'
 import { useCatalogFilterStore } from '@/features/catalog/store/useCatalogFilterStore'
@@ -87,6 +87,16 @@ export function HomePage() {
         </section>
       ) : null}
 
+      <PromoBanners
+        onExploreDiscounts={handleExploreDiscounts}
+        onExploreCategories={() => scrollToElement('#new-arrivals')}
+      />
+
+      <TopWeeklyBooks
+        books={data?.topWeeklyBooks ?? []}
+        isLoading={isLoading}
+      />
+
       <HomeBookShowcaseSection
         id="bestsellers"
         title="Bestsellers"
@@ -105,19 +115,6 @@ export function HomePage() {
         books={data?.newArrivals ?? []}
         isLoading={isLoading}
         emptyMessage="Newly added books will appear here."
-      />
-
-      <PromoBanners
-        onExploreDiscounts={handleExploreDiscounts}
-        onExploreCategories={() => scrollToElement('#new-arrivals')}
-      />
-
-      <FeaturedBooksGrid
-        allBooks={data?.allBooks ?? []}
-        featuredBooks={data?.featuredBooks ?? []}
-        categories={data?.categories ?? []}
-        authors={data?.topAuthors ?? []}
-        isLoading={isLoading}
       />
 
       <ValuePropsStrip />
