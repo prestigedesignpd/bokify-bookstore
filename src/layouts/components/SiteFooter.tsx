@@ -359,9 +359,9 @@ export function SiteFooter() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Visit 9ElevenTech"
-        className="fixed bottom-3 left-3 z-50 flex items-center gap-2 rounded-full border border-white/15 bg-brand-ink/95 px-3 py-2 shadow-[0_8px_30px_rgba(0,0,0,0.28)] backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-emerald-400/50 hover:bg-brand-ink sm:bottom-5 sm:left-5"
+        className="fixed bottom-3 left-3 z-50 flex items-center gap-2 rounded-xl border border-white/15 bg-black px-3 py-2.5 shadow-[0_8px_30px_rgba(0,0,0,0.32)] transition-all duration-200 hover:-translate-y-0.5 hover:border-white/30 hover:shadow-[0_12px_36px_rgba(0,0,0,0.38)] sm:bottom-5 sm:left-5"
       >
-        <span className="text-[10px] font-medium text-white/60">Developed by</span>
+        <span className="text-[10px] font-medium text-white/70">Developed by</span>
         <img
           src={nineElevenLogo}
           alt="9ElevenTech — Engineering the Future"
