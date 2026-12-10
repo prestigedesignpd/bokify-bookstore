@@ -1,0 +1,146 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: 'Fraunces', Georgia, serif;
+    --font-sans: 'Geist Variable', -apple-system, BlinkMacSystemFont, sans-serif;
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --color-brand-emerald: var(--brand-emerald);
+    --color-brand-emerald-hover: var(--brand-emerald-hover);
+    --color-brand-mint: var(--brand-mint);
+    --color-surface-dark: var(--surface-dark);
+    --color-surface-tinted: var(--surface-tinted);
+    --color-star: var(--star);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    --background: #FAFAF8;
+    --foreground: #0D1110;
+    --card: #FFFFFF;
+    --card-foreground: #0D1110;
+    --popover: #FFFFFF;
+    --popover-foreground: #0D1110;
+    --primary: #0E7C4D;
+    --primary-foreground: #FFFFFF;
+    --secondary: #F1F4F1;
+    --secondary-foreground: #0D1110;
+    --muted: #F1F4F1;
+    --muted-foreground: #4E5A55;
+    --accent: #E4F3EC;
+    --accent-foreground: #095C38;
+    --destructive: #DC2626;
+    --border: #E2E7E4;
+    --input: #D4DCD8;
+    --ring: #0E7C4D;
+    --brand-emerald: #0E7C4D;
+    --brand-emerald-hover: #095C38;
+    --brand-mint: #E4F3EC;
+    --surface-dark: #0B0E0D;
+    --surface-tinted: #F1F4F1;
+    --star: #D99B26;
+    --chart-1: #0E7C4D;
+    --chart-2: #16A34A;
+    --chart-3: #095C38;
+    --chart-4: #4E5A55;
+    --chart-5: #0D1110;
+    --radius: 0.625rem;
+    --sidebar: #F6F8F6;
+    --sidebar-foreground: #0D1110;
+    --sidebar-primary: #0E7C4D;
+    --sidebar-primary-foreground: #FFFFFF;
+    --sidebar-accent: #E4F3EC;
+    --sidebar-accent-foreground: #095C38;
+    --sidebar-border: #E2E7E4;
+    --sidebar-ring: #0E7C4D;
+}
+
+.dark {
+    --background: #0B0E0D;
+    --foreground: #F4F6F5;
+    --card: #121715;
+    --card-foreground: #F4F6F5;
+    --popover: #121715;
+    --popover-foreground: #F4F6F5;
+    --primary: #22C57E;
+    --primary-foreground: #07120D;
+    --secondary: #1A211E;
+    --secondary-foreground: #F4F6F5;
+    --muted: #1A211E;
+    --muted-foreground: #9AA7A1;
+    --accent: #143326;
+    --accent-foreground: #6EE7B7;
+    --destructive: #EF4444;
+    --border: rgba(255, 255, 255, 0.1);
+    --input: rgba(255, 255, 255, 0.15);
+    --ring: #22C57E;
+    --brand-emerald: #22C57E;
+    --brand-emerald-hover: #16A368;
+    --brand-mint: #143326;
+    --surface-dark: #060807;
+    --surface-tinted: #141A17;
+    --star: #FBBF24;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans scroll-smooth antialiased;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+  }
+}
+
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

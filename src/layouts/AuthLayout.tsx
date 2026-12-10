@@ -1,0 +1,21 @@
+import type { ReactNode } from 'react'
+import { ScrollToTopButton } from '@/components/shared/ScrollToTopButton'
+import { CartDrawer } from '@/features/cart/components/CartDrawer'
+import { SiteFooter } from './components/SiteFooter'
+import { SiteHeader } from './components/SiteHeader'
+
+type AuthLayoutProps = {
+  children: ReactNode
+}
+
+export function AuthLayout({ children }: AuthLayoutProps) {
+  return (
+    <div id="top" className="flex min-h-screen flex-col bg-background text-foreground">
+      <SiteHeader />
+      <main className="flex-1">{children}</main>
+      <SiteFooter />
+      <CartDrawer />
+      <ScrollToTopButton />
+    </div>
+  )
+}
